@@ -1,0 +1,12 @@
+
+step 1: load pdb in pymol
+Go plugin APBS>click all three option it not marked>run, 
+it might take few minutes depending on the computer
+
+step 2: generate publication quality figure
+#Publication quality image rendering in pymol
+set surface_quality, 1
+set ray_trace_mode, 1
+bg_color white
+ray 2400,2400 #for low power computer go for 1080x1080 pixel
+png surface_charge.png, dpi=300
